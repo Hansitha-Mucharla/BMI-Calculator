@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator - Body Mass Index Calculator</title>
+    <meta name="description" content="Calculate your Body Mass Index (BMI) easily with our free BMI calculator. Get instant results and understand what your BMI means for your health.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <div class="header-section">
+            <div class="content-grid">
+                <!-- Left Column - Text and Calculator -->
+                <div class="left-column">
+                    <div class="intro-section">
+                        <div class="icon-container">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h1 class="main-title">
+                            Body Mass<br>
+                            Index<br>
+                            Calculator
+                        </h1>
+                        <p class="description">
+                            Better understand your weight in relation to your height using our body mass index (BMI) calculator. While BMI is not the sole determinant of a healthy weight, it offers a valuable starting point to evaluate your overall health and well-being.
+                        </p>
+                    </div>
+                    
+                    <!-- BMI Calculator -->
+                    <div class="calculator-container">
+                        <div class="calculator-card">
+                            <h3 class="calculator-title">Enter your details below</h3>
+                            
+                            <!-- Unit Selection -->
+                            <div class="unit-selection">
+                                <label class="radio-option">
+                                    <input type="radio" name="unit" value="metric" checked>
+                                    <span class="radio-custom"></span>
+                                    Metric
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="unit" value="imperial">
+                                    <span class="radio-custom"></span>
+                                    Imperial
+                                </label>
+                            </div>
+
+                            <!-- Input Fields -->
+                            <div class="input-grid">
+                                <div class="input-group">
+                                    <label class="input-label">Height</label>
+                                    <div class="input-container">
+                                        <input type="number" id="height" placeholder="0" class="input-field">
+                                        <span class="input-unit" id="height-unit">cm</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="input-group">
+                                    <label class="input-label">Weight</label>
+                                    <div class="input-container">
+                                        <input type="number" id="weight" placeholder="0" class="input-field">
+                                        <span class="input-unit" id="weight-unit">kg</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Calculate Button / Result -->
+                            <div class="result-container">
+                                <button id="calculate-btn" class="calculate-btn">Welcome!</button>
+                                <div id="result-display" class="result-display hidden">
+                                    <p class="result-subtitle">Your BMI is</p>
+                                    <p class="result-value" id="bmi-value">0</p>
+                                    <p class="result-category" id="bmi-category">Normal</p>
+                                    <p class="result-description" id="bmi-description">Description here</p>
+                                    <button id="reset-btn" class="reset-btn">Calculate Again</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column - Hero Image -->
+                <div class="right-column">
+                    <div class="hero-image-container">
+                        <img src="image bmi calulator professional.jpg" alt="Man enjoying a healthy meal" class="hero-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Results Section -->
+        <div class="results-section">
+            <div class="content-grid">
+                <div class="mobile-image">
+                    <img src="man-eating.jpg.jpg" alt="Man enjoying a healthy meal" class="section-image">
+                </div>
+                
+                <div class="desktop-image">
+                    <img src="man-eating.jpg.jpg" alt="Man enjoying a healthy meal" class="section-image">
+                </div>
+
+                <div class="results-content">
+                    <h2 class="section-title">What your BMI result means</h2>
+                    <p class="section-description">
+                        A BMI range of 18.5 to 24.9 is considered a 'healthy weight.' 
+                        Maintaining a healthy weight may lower your chances of experiencing health issues later on, such as obesity and type 2 diabetes. Aim for a nutritious diet with reduced fat and sugar content, incorporating ample fruits and vegetables. Additionally, strive for regular physical activity, ideally about 30 minutes daily for five days a week.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features Section -->
+        <div class="features-section">
+            <div class="content-container">
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon pink-bg">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" stroke="#ec4899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Healthy Eating</h3>
+                        <p class="feature-description">Healthy eating promotes weight control, disease prevention, better digestion, immunity, mental clarity, and mood.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon orange-bg">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="#ea580c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Regular Exercise</h3>
+                        <p class="feature-description">Exercise improves fitness, aids weight control, elevates mood, and reduces disease risk, fostering wellness and longevity.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon mint-bg">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke="#0d9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Adequate sleep</h3>
+                        <p class="feature-description">Sleep enhances mental clarity, emotional stability, and physical wellness, promoting overall restoration and rejuvenation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Limitations Section -->
+        <div class="limitations-section">
+            <div class="content-container">
+                <h2 class="section-title">Limitations of BMI</h2>
+                
+                <div class="limitations-grid">
+                    <div class="limitations-intro">
+                        <p class="section-description">
+                            Although BMI is often a practical indicator of healthy weight, it is not suited for every person. Specific groups should carefully consider their BMI outcomes, and in certain cases, the measurement may not be beneficial to use.
+                        </p>
+                    </div>
+                    
+                    <div class="limitations-cards">
+                        <div class="limitation-cards-row">
+                            <div class="limitation-card">
+                                <div class="limitation-header">
+                                    <div class="limitation-icon orange-bg">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" stroke="#ea580c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <circle cx="9" cy="7" r="4" stroke="#ea580c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M23 21v-2a4 4 0 0 0-3-3.87" stroke="#ea580c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M16 3.13a4 4 0 0 1 0 7.75" stroke="#ea580c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </div>
+                                    <h3 class="limitation-title">Gender</h3>
+                                </div>
+                                <p class="limitation-description">The development and body fat composition of girls and boys vary with age. Consequently, a child's age and gender are considered when evaluating their BMI.</p>
+                            </div>
+
+                            <div class="limitation-card">
+                                <div class="limitation-header">
+                                    <div class="limitation-icon blue-bg">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <line x1="16" y1="2" x2="16" y2="6" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <line x1="8" y1="2" x2="8" y2="6" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <line x1="3" y1="10" x2="21" y2="10" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </div>
+                                    <h3 class="limitation-title">Age</h3>
+                                </div>
+                                <p class="limitation-description">In aging individuals, increased body fat and muscle loss may cause BMI to underestimate body fat content.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="limitation-cards-row">
+                            <div class="limitation-card">
+                                <div class="limitation-header">
+                                    <div class="limitation-icon green-bg">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M6.5 6.5h11v11h-11z" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M9.5 9.5v5" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M14.5 9.5v5" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </div>
+                                    <h3 class="limitation-title">Muscle</h3>
+                                </div>
+                                <p class="limitation-description">BMI may misclassify muscular individuals as overweight or obese, as it doesn't differentiate muscle from fat.</p>
+                            </div>
+
+                            <div class="limitation-card">
+                                <div class="limitation-header">
+                                    <div class="limitation-icon purple-bg">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <circle cx="12" cy="7" r="4" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </div>
+                                    <h3 class="limitation-title">Pregnancy</h3>
+                                </div>
+                                <p class="limitation-description">Expectant mothers experience weight gain due to their growing baby. Maintaining a healthy pre-pregnancy BMI is advisable to minimise health risks for both mother and child.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="limitation-card full-width">
+                            <div class="limitation-header">
+                                <div class="limitation-icon red-bg">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="12" cy="12" r="3" stroke="#dc2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M12 1v6m0 6v6" stroke="#dc2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M21 12h-6m-6 0H3" stroke="#dc2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </div>
+                                <h3 class="limitation-title">Race</h3>
+                            </div>
+                            <p class="limitation-description">Certain health concerns may affect individuals of some Black and Asian origins at lower BMIs than others. To learn more, it is advised to discuss this with your GP or practice nurse.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
